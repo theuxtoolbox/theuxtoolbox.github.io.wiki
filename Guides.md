@@ -1,5 +1,5 @@
-#### How to contribute
+# How to contribute
 xxx
 
-#### Code of conduct ([inspo](https://www.design.systems/code-of-conduct))
+# Code of conduct ([inspo](https://www.design.systems/code-of-conduct))
 xxx
