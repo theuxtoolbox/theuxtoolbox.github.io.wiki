@@ -1,10 +1,10 @@
 Welcome to the theuxtoolbox.github.io wiki!
-
-Key objects
+---
+### Key objects
 - What is a stage?
 - What is a manual?
 - What is a tool?
 
-Guides
+### Guides
 - How to contribute
 - Code of conduct ([inspo](https://www.design.systems/code-of-conduct))
