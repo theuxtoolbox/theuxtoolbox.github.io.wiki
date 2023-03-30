@@ -1,8 +1,8 @@
-#### What is a stage?
+## What is a stage?
 xxx
 
-#### What is a manual?
+## What is a manual?
 xxx
 
-#### What is a tool?
+## What is a tool?
 xxx
