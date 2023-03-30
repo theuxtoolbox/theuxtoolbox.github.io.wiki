@@ -7,3 +7,4 @@ Key objects
 
 Guides
 - How to contribute
+- Code of conduct ([inspo](https://www.design.systems/code-of-conduct))
